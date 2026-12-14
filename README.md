@@ -38,10 +38,3 @@ Portofolio/
 ├── postcss.config.mjs  # PostCSS configuration
 ├── tailwind.config.ts  # Tailwind CSS theme configuration
 └── tsconfig.json       # TypeScript compiler configuration
-
-
-GitHub: github.com/SyukronJR
-
-LinkedIn: linkedin.com/in/muhammadsyukron852
-
-Email: muhammadsyukron.dev@gmail.com

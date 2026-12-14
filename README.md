@@ -40,32 +40,6 @@ Portofolio/
 └── tsconfig.json       # TypeScript compiler configuration
 
 
-Getting Started
-Clone the repository:
-
-Bash
-git clone [https://github.com/SyukronJR/Portofolio.git](https://github.com/SyukronJR/Portofolio.git)
-cd Portofolio
-Install dependencies:
-
-Bash
-npm install
-Configure environment variables:
-Create a .env.local file in the root directory and add the required environment variables (such as RESEND_API_KEY for the /api/contact email endpoint).
-
-Run in development mode:
-
-Bash
-npm run dev
-Verify production build:
-
-Bash
-npm run build
-Author
-Muhammad Syukron
-
-Portfolio: sykrnnn-dev.vercel.app
-
 GitHub: github.com/SyukronJR
 
 LinkedIn: linkedin.com/in/muhammadsyukron852
